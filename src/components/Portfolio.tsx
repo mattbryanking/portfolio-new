@@ -62,8 +62,8 @@ export default function Portfolio() {
 
               <AnimateIn delay={STAGGER_DELAY * 9}>
                 <div className="portfolio-text">
-                  currently building things at{" "}
-                  <PortfolioLink href="https://www.globalpayments.com/genius" target="_blank">
+                  building Genius at{" "}
+                  <PortfolioLink href="https://www.globalpayments.com/point-of-sale/enterprise/food-service-management" target="_blank">
                     Global Payments
                   </PortfolioLink>
                 </div>
@@ -105,7 +105,7 @@ export default function Portfolio() {
 
               <AnimateIn delay={STAGGER_DELAY * 17}>
                 <p className="portfolio-text">
-                  i spent my time at GVSU writing software and obsessing over how people interact with it. currently working on software for restaurants and hospitality. find me tinkering with retro hardware and playing skateboarding games
+                  i spent my time at GVSU writing software and obsessing over how people interact with it. currently working on products for restaurants and hospitality. find me tinkering with retro hardware and playing skateboarding games
                 </p>
               </AnimateIn>
             </section>
